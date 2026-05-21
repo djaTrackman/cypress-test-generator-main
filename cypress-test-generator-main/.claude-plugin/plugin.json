@@ -1,0 +1,5 @@
+{
+  "name": "cypress-test-generator",
+  "version": "0.1.0",
+  "description": "Auto-generates Cypress regression/smoke tests from branch diff and syncs them with Azure DevOps Test Plans. Supports regression and smoke test variants with happy-path and negative-path scenarios."
+}

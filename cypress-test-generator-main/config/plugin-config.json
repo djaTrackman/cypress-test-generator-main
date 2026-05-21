@@ -1,0 +1,25 @@
+{
+  "azureDevOps": {
+    "organization": "your-org",
+    "project": "your-project",
+    "defaultTestPlanId": null,
+    "rootSuites": {
+      "regression": "Regression Tests",
+      "smoke": "Smoke Tests"
+    }
+  },
+  "cypress": {
+    "testsRoot": "cypress/e2e",
+    "regressionDir": "cypress/e2e/regression",
+    "smokeDir": "cypress/e2e/smoke",
+    "namingConvention": "{feature}.{type}.cy.ts"
+  },
+  "git": {
+    "baseBranch": "main",
+    "commitPrefix": "test(cypress):"
+  },
+  "smokeFilters": {
+    "forbiddenIntercepts": ["POST", "PUT", "PATCH", "DELETE"],
+    "forbiddenCommands": ["cy.task('db:seed')", "cy.task('db:reset')"]
+  }
+}

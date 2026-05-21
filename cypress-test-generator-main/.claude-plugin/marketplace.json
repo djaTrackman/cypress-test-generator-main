@@ -1,0 +1,19 @@
+{
+  "name": "cypress-test-generator",
+  "owner": {
+    "name": "Dawid Jaz",
+    "email": "dja@trackman.com"
+  },
+  "plugins": [
+    {
+      "name": "cypress-test-generator",
+      "description": "Auto-generates Cypress regression/smoke tests from branch diff and syncs them with Azure DevOps Test Plans. Supports regression and smoke test variants with happy-path and negative-path scenarios.",
+      "version": "0.1.0",
+      "strict": false,
+      "source": {
+        "source": "url",
+        "url": "https://github.com/TrackMan/cypress-test-generator.git"
+      }
+    }
+  ]
+}
